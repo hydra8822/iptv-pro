@@ -14,6 +14,7 @@ An IPTV player for Android TV boxes, made for the remote control.
 - **Light on storage**: with Xtream, movies and series load only when you open a category
 - **Live preview and guide** (now and next) beside the channel list, when the provider offers it
 - **Up to 3 users**, each with their own favourites and history, with an optional PIN
+- **Clear watching history** for each user: live, movies, series or everything
 - **Parental lock** for adult categories: ask for a PIN, or hide them completely
 - **Subtitles and audio tracks** that are inside the video, with language and text size settings
 - **Subscription end date** for Xtream accounts
