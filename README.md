@@ -11,6 +11,7 @@ An IPTV player for Android TV boxes, made for the remote control.
 - **Live, movies and series** with categories, search and channel logos
 - **Several lists together**: M3U links and Xtream accounts. The same channel in two lists appears once, and the second link is used as a backup
 - **Add a list with your phone**: scan the QR code on the TV
+- **Add many lists at once**: choose a .txt file on your phone, with one link per line
 - **Light on storage**: with Xtream, movies and series load only when you open a category
 - **Live preview and guide** (now and next) beside the channel list, when the provider offers it
 - **Up to 3 users**, each with their own favourites and history, with an optional PIN
